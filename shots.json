@@ -1,0 +1,32 @@
+{
+  "site": "Sagara — Indonesia in figures",
+  "base_url": "http://localhost:8080/",
+  "viewport_default": "1280x800",
+  "shots": [
+    {
+      "file": "1-home.jpg",
+      "route": "#/",
+      "viewport": "1280x800",
+      "shows": "Dashboard: headline indicator cards with sparklines and year deltas, age-structure line chart, top-10 provincial output bars, latest-observations table",
+      "cover": true
+    },
+    {
+      "file": "2-indicator.jpg",
+      "route": "#/indicator/population",
+      "viewport": "1280x800",
+      "shows": "Indicator detail: Population headline value, full 1960-2024 series chart, year-range toggle, definition and source panel, observation table"
+    },
+    {
+      "file": "3-provinces.jpg",
+      "route": "#/provinces",
+      "viewport": "1280x800",
+      "shows": "Provinces explorer: summary strip, search and island/metric controls, output bar chart, sortable 34-province table with national totals row"
+    },
+    {
+      "file": "4-phone.jpg",
+      "route": "#/indicator/gdp",
+      "viewport": "390x844",
+      "shows": "Phone layout of the GDP detail page: single column, stacked header, chart and controls sized for a 390 px viewport"
+    }
+  ]
+}

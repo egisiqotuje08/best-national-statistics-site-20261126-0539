@@ -1,0 +1,8 @@
+# Build output from `MAKEFUN_OUTPUT_DIR=out node main.ts` — regenerated, never committed.
+out/
+out-first/
+
+# Local tooling leftovers
+__pycache__/
+*.pyc
+.DS_Store
